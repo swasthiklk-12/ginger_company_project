@@ -37,4 +37,4 @@ This project is designed to run instantly on any Windows machine with Python ins
    & "C:\Program Files\Python313\python.exe" -m pip install -r requirements.txt
 
 
-   hosted link:https://ginger-pipelineproject.onrender.com/docs#/default/get_results_results__task_id__get
+   hostd link:   https://ginger-pipelineproject.onrender.com/docs#/default/get_results_results__task_id__get
