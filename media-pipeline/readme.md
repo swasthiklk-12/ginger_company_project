@@ -38,3 +38,5 @@ This project is designed to run instantly on any Windows machine with Python ins
 
 
    hostd link:   https://ginger-pipelineproject.onrender.com/docs#/default/get_results_results__task_id__get
+
+   ginger-pipelineproject.onrender.com
